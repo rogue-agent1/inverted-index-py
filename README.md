@@ -1,0 +1,1 @@
+# inverted-index-py\n\nZero-dependency Python CLI.\n\n```bash\npython3 inverted_index.py\n```\n
